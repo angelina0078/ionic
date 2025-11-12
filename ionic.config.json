@@ -1,0 +1,7 @@
+{
+  "name": "Gringa-Budines",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
