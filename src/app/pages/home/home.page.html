@@ -1,0 +1,33 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <!-- Botón para abrir el menú lateral -->
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Inicio</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <h2>¡Bienvenido a Mi Tienda!</h2>
+  <p>
+    Usá el botón de menú (☰) arriba a la izquierda para navegar a otras secciones:
+  </p>
+
+  <ion-list>
+    <ion-item routerLink="/productos">
+      <ion-icon slot="start" name="pricetags-outline"></ion-icon>
+      <ion-label>Ir a Productos</ion-label>
+    </ion-item>
+
+    <ion-item routerLink="/carrito">
+      <ion-icon slot="start" name="cart-outline"></ion-icon>
+      <ion-label>Ver Carrito</ion-label>
+    </ion-item>
+
+    <ion-item routerLink="/sobre-nosotros">
+      <ion-icon slot="start" name="information-circle-outline"></ion-icon>
+      <ion-label>Sobre Nosotros</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

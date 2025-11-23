@@ -35,3 +35,18 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+:root {
+    /* Colores principales */
+    --ion-color-primary: #ff7a00; /* naranja */
+    --ion-color-primary-rgb: 255, 122, 0;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #e06b00;
+    --ion-color-primary-tint: #ff9133;
+  
+    /* Fondo general blanco */
+    --ion-background-color: #ffffff;
+    --ion-item-background: #ffffff;
+  }
+  
